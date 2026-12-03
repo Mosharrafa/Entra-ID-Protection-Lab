@@ -1,0 +1,19 @@
+{
+  "displayName": "ID Protection - Medium and High Sign-in Risk - Pilot",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "clientAppTypes": ["all"],
+    "applications": {
+      "includeApplications": ["All"]
+    },
+    "users": {
+      "includeGroups": ["<PILOT_GROUP_OBJECT_ID>"],
+      "excludeUsers": ["<EMERGENCY_ACCESS_USER_OBJECT_ID>"]
+    },
+    "signInRiskLevels": ["medium", "high"]
+  },
+  "grantControls": {
+    "operator": "AND",
+    "builtInControls": ["mfa"]
+  }
+}
