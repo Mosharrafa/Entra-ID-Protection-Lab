@@ -1,4 +1,6 @@
 # Microsoft Entra ID Protection Lab: Risk-Based Conditional Access
+<img width="1286" height="627" alt="image" src="https://github.com/user-attachments/assets/4c6af167-691d-4b63-943e-9867a7e098f0" />
+
 
 **Lab 4 of my IAM portfolio.** It builds on the hybrid tenant from [Lab 1: Hybrid Identity Lab (AD + Entra ID)](https://github.com/Mosharrafa/Hybrid-Identity-Lab-AD-Entra). See also [Lab 2: Entra PIM](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab) and [Lab 3: Entra SAML SSO](https://github.com/Mosharrafa/Entra-SAML-SSO-Lab).
 
