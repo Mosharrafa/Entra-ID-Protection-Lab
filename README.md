@@ -4,6 +4,10 @@
 
 **Lab 4 of my IAM portfolio.** It builds on the hybrid tenant from [Lab 1: Hybrid Identity Lab (AD + Entra ID)](https://github.com/Mosharrafa/Hybrid-Identity-Lab-AD-Entra). See also [Lab 2: Entra PIM](https://github.com/Mosharrafa/Entra-PIM-JIT-Access-Lab) and [Lab 3: Entra SAML SSO](https://github.com/Mosharrafa/Entra-SAML-SSO-Lab).
 
+
+**Follow-up:** [Lab 4.1: Entra ID Protection Validation](https://github.com/Mosharrafa/Entra-ID-Protection-Validation-Lab) verifies the policy match, session revocation and password writeback items listed as not yet verified below.
+
+
 I configured two risk-based Conditional Access policies in a hybrid Microsoft Entra lab, generated an anonymous-network sign-in with Tor Browser, and investigated what Entra ID Protection detected. The sign-in succeeded. Entra flagged an **Anonymous IP address** risk event and marked the lab user **Medium risk / At risk**. I then initiated **Revoke sessions** from the risky-user pane. This write-up separates what I verified from what I would still test.
 
 [Evidence](#evidence-and-results) · [How this works in production](#how-this-works-in-production) · [Policy JSON](policies/README.md) · [Production runbook](docs/production-runbook.md) · [Interview and SC-300 practice](docs/interview-and-sc300.md) · [References](#references)
